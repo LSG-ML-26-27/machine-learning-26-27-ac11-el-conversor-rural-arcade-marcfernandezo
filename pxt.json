@@ -1,11 +1,12 @@
 {
-    "name": "Demo",
-    "description": "",
+    "name": "El conversor rural",
+    "description": "Mercat d’intercanvi de productes rurals",
+    "version": "1.0.0",
     "dependencies": {
         "device": "*"
     },
     "files": [
-        "main.blocks",
+        "main.py",
         "main.ts",
         "README.md",
         "assets.json"
@@ -14,11 +15,11 @@
         "test.ts"
     ],
     "targetVersions": {
-        "target": "1.12.56",
+        "target": "4.2.2",
         "targetId": "arcade"
     },
     "supportedTargets": [
         "arcade"
     ],
-    "preferredEditor": "blocksprj"
+    "preferredEditor": "pyprj"
 }

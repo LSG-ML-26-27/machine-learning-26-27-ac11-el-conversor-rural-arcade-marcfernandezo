@@ -1,33 +1,29 @@
- 
+# El conversor rural
 
+Obre [MakeCode Arcade](https://arcade.makecode.com/) i importa el fitxer [arcade-conversor-rural.png](arcade-conversor-rural.png?raw=true) des de l'ordinador. El codi font és a [main.py](main.py).
 
-> Open this page at [https://raimonizard.github.io/demo/](https://raimonizard.github.io/demo/)
+## Com es juga
 
-## Use as Extension
+1. Tria què vols comprar amb les fletxes i prem **A**.
+2. Puja o baixa la quantitat amb ↑ i ↓. Amb ← i → pots ajustar el pes de 10 en 10 grams o sumar i restar 10 unitats.
+3. Prem **A** per veure el cost. Amb ← i → pots canviar el producte amb què pagues. Per exemple, pots comprar 5 cavalls amb 12 cabres.
+4. Prem **B** per corregir la quantitat o **A** per tornar al menú. Tria **Sortir** per tancar el mercat.
 
-This repository can be added as an **extension** in MakeCode.
+## Equivalències
 
-* open [https://arcade.makecode.com/](https://arcade.makecode.com/)
-* click on **New Project**
-* click on **Extensions** under the gearwheel menu
-* search for **https://github.com/raimonizard/demo** and import
+| Producte | Llenya de pi |
+|---|---:|
+| 1 gallina | 6 kg |
+| 1,5 kg de patates | 2 kg |
+| 1 cabra | 5 kg |
+| 12 ous | 3 kg |
+| 1 cavall | 12 kg |
 
-## Edit this project ![Build status badge](https://github.com/raimonizard/demo/workflows/MakeCode/badge.svg)
+La funció `convertir` multiplica la quantitat pel preu del producte i divideix el resultat pel preu del mitjà de pagament. Cada punt de preu equival a 1/12 kg de llenya. El programa arrodoneix els pesos a dos decimals i avisa si el pagament requereix fraccions d'animals o d'ous.
 
-To edit this repository in MakeCode.
+## Pantalles generades amb el codi del joc i la font d'Arcade
 
-* open [https://arcade.makecode.com/](https://arcade.makecode.com/)
-* click on **Import** then click on **Import URL**
-* paste **https://github.com/raimonizard/demo** and click import
-
-## Blocks preview
-
-This image shows the blocks code from the last commit in master.
-This image may take a few minutes to refresh.
-
-![A rendered view of the blocks](https://github.com/raimonizard/demo/raw/master/.github/makecode/blocks.png)
-
-#### Metadata (used for search, rendering)
-
-* for PXT/arcade
-<script src="https://makecode.com/gh-pages-embed.js"></script><script>makeCodeRender("{{ site.makecode.home_url }}", "{{ site.github.owner_name }}/{{ site.github.repository_name }}");</script>
+| Menú | Quantitat |
+|---|---|
+| ![Tria de producte](docs/menu.png) | ![Tres gallines](docs/quantitat.png) |
+| ![Cost de 18 kg de llenya](docs/resultat.png) | ![Avís en intentar pagar amb un cavall i mig](docs/avis.png) |

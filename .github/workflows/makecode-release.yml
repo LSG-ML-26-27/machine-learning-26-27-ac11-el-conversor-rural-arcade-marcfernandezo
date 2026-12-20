@@ -11,23 +11,23 @@ jobs:
 
     strategy:
       matrix:
-        node-version: [8.x]
+        node-version: [22.x]
 
     steps:
-      - uses: actions/checkout@v1
+      - uses: actions/checkout@v4
       - name: install node.js ${{ matrix.node-version }}
-        uses: actions/setup-node@v1
+        uses: actions/setup-node@v4
         with:
           node-version: ${{ matrix.node-version }}
       - name: install makecode
         run: |
-          npm install -g pxt
+          npm install -g pxt@0.5.1
           pxt target arcade
       - name: build js
         run: |
           pxt clean
           pxt install
-          pxt build --cloud
+          pxt build
       - name: build D51
         continue-on-error: true
         run: |
